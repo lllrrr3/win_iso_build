@@ -26,7 +26,7 @@ Manual only: `workflow_dispatch`. Normally triggered via API by `Win_ISO_Patchin
 The build matrix is defined in `.github/version-config.json`:
 
 - `versions` → product name and ISO label
-- `locales` → language list (`zh-CN`, `en-US`)
+- `locales` → language list (`zh-CN`, `zh-TW`, `en-US`)
 - `releases` → per locale/version: `release_tag` (tag in win_iso_zip) and `expected_hash` (SHA256 of the base ISO)
 
 ## Pipeline

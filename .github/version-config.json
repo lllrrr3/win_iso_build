@@ -27,6 +27,7 @@
     },
     "locales": [
         "zh-CN",
+        "zh-TW",
         "en-US"
     ],
     "releases": {
@@ -72,6 +73,24 @@
             "14393": {
                 "release_tag": "Windows_10_LTSB_2016_X64_ZH-CN",
                 "expected_hash": "a4f454748d50d2461957d6d3b0ac80af6e2248614147d9fadc69f2eae83b376f"
+            }
+        },
+        "zh-TW": {
+            "26100": {
+                "release_tag": "Windows_11_LTSC_2024_X64_ZH-TW",
+                "expected_hash": "3140708fad44a3dda089ec0dfa7a4fd8d0e70d63e31e1bc483404aeb8cab730c"
+            },
+            "19041": {
+                "release_tag": "Windows_10_LTSC_2021_X64_ZH-TW",
+                "expected_hash": "ffdfea3d3b77f041f019b9cc095e1197648bb689ec59582442460ad98e01347a"
+            },
+            "17763": {
+                "release_tag": "Windows_10_LTSC_2019_X64_ZH-TW",
+                "expected_hash": "f13fc406fdd4f51a27d868048fba083372d829b8eecce819a56b05c16f80b3e1"
+            },
+            "14393": {
+                "release_tag": "Windows_10_LTSB_2016_X64_ZH-TW",
+                "expected_hash": "b34e9cbd636ea732778b8116063fccba978921805f9b209878fa44d030b4bef2"
             }
         }
     }

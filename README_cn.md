@@ -26,7 +26,7 @@ Win_ISO_Patching_Scripts  ──(dispatch)──→  win_iso_build  ──(downl
 构建矩阵由 `.github/version-config.json` 定义：
 
 - `versions` → 产品名称和 ISO 标签
-- `locales` → 语言列表（`zh-CN`, `en-US`）
+- `locales` → 语言列表（`zh-CN`, `zh-TW`, `en-US`）
 - `releases` → 每种语言/版本对应的 `release_tag`（win_iso_zip 那边的 tag）和 `expected_hash`（原版 ISO 的 SHA256）
 
 ## 流程
