@@ -150,7 +150,7 @@ jobs:
               }
             }
           }
-          $meta4 = Invoke-RestMethodWithRetry "https://api.github.com/repos/adavak/Win_ISO_Patching_Scripts/contents/Scripts/${{ matrix.version.meta4_file }}"
+          $meta4 = Invoke-RestMethodWithRetry "https://api.github.com/repos/lllrrr3/Win_ISO_Patching_Scripts/contents/Scripts/${{ matrix.version.meta4_file }}"
           $xmlText = [System.Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($meta4.content))
           $names = [regex]::Matches($xmlText, 'file name="([^"]+)"') | ForEach-Object { $_.Groups[1].Value }
           $sorted = $names | Sort-Object { [int]($_ -replace '^.*kb(\d+).*$', '$1') }
@@ -225,7 +225,7 @@ jobs:
         run: |
           $maxAttempts = 5
           $delaySeconds = 120
-          $repoUrl = 'https://github.com/adavak/Win_ISO_Patching_Scripts.git'
+          $repoUrl = 'https://github.com/lllrrr3/Win_ISO_Patching_Scripts.git'
           for ($i = 1; $i -le $maxAttempts; $i++) {
             Write-Host "Cloning patch scripts (attempt $i/$maxAttempts)..."
             & git clone $repoUrl patcher
